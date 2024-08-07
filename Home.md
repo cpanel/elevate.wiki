@@ -1,1 +1,1 @@
-This project builds on the [Alma Linux Elevate](https://wiki.almalinux.org/elevate/ELevate-quickstart-guide.html) project, which leans heavily on the [LEAPP Project](https://leapp.readthedocs.io/en/latest/) created for in-place upgrades of RedHat based systems. If you 
+[![Intro video to Elevate](https://img.youtube.com/vi/Ag9-RneFqmc/0.jpg)](https://www.youtube.com/watch?v=Ag9-RneFqmc)
